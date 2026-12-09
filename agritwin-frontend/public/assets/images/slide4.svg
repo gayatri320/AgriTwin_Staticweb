@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe8d5"/><stop offset="1" stop-color="#f7f9f5"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c9a0dc"/><stop offset="1" stop-color="#5b3a6b"/></linearGradient></defs><rect width="1200" height="700" fill="url(#s)"/><circle cx="950" cy="150" r="70" fill="#fff6c9"/><path d="M0 330 Q300 250 600 320 T1200 290 V700 H0Z" fill="#5b3a6b" opacity=".5"/><path d="M0 400 H1200 V700 H0Z" fill="url(#g)"/><g stroke="#5b3a6b" stroke-width="6" opacity=".55"><path d='M460 400 L-730 700' fill='none'/>
+<path d='M480 400 L-540 700' fill='none'/>
+<path d='M500 400 L-350 700' fill='none'/>
+<path d='M520 400 L-160 700' fill='none'/>
+<path d='M540 400 L30 700' fill='none'/>
+<path d='M560 400 L220 700' fill='none'/>
+<path d='M580 400 L410 700' fill='none'/>
+<path d='M600 400 L600 700' fill='none'/>
+<path d='M620 400 L790 700' fill='none'/>
+<path d='M640 400 L980 700' fill='none'/>
+<path d='M660 400 L1170 700' fill='none'/>
+<path d='M680 400 L1360 700' fill='none'/>
+<path d='M700 400 L1550 700' fill='none'/>
+<path d='M720 400 L1740 700' fill='none'/>
+<path d='M740 400 L1930 700' fill='none'/></g></svg>

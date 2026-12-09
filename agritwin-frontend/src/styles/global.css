@@ -1,0 +1,31 @@
+:root{--forest:#123D2A;--green:#2F855A;--lime:#A3D977;--bg:#F7F9F5;--ink:#1d2a23;--mute:#5f6e65;--line:#e4eadf;--r:18px;--sh:0 8px 30px rgba(18,61,42,.08);--nav-h:72px}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:'Plus Jakarta Sans','Noto Sans Devanagari',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,svg,video{max-width:100%}
+h1,h2,h3,h4{line-height:1.15;margin:0 0 .5em;letter-spacing:-.02em;color:var(--forest)}
+h2{font-size:clamp(1.8rem,4vw,2.9rem)}h3{font-size:1.15rem}
+p{margin:0 0 1em}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px;border-radius:6px}
+.container{width:min(1200px,100% - 2.5rem);margin-inline:auto}
+.skip{position:absolute;left:-999px;top:0;background:#fff;padding:.5rem 1rem;z-index:200}.skip:focus{left:8px;top:8px}
+.section{padding:clamp(4rem,9vw,7rem) 0}
+.section--tint{background:#eef3ea}
+.section--dark{background:var(--forest);color:#e9f3e5}.section--dark h2{color:#fff}
+.section__head{max-width:720px;margin:0 auto 3rem;text-align:center}
+.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--mute)}.section--dark .lead{color:#b9d1c2}
+.muted{color:var(--mute);font-size:.95rem}.muted--light{color:#b9d1c2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.85rem 1.5rem;border-radius:999px;border:2px solid transparent;font-weight:700;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;min-height:46px}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn--lime{background:var(--lime);color:var(--forest)}.btn--lime:hover{box-shadow:0 8px 24px rgba(163,217,119,.45)}
+.btn--ghost{background:transparent;border-color:rgba(255,255,255,.6);color:#fff}.btn--ghost:hover{background:rgba(255,255,255,.12)}
+.btn--green{background:var(--green);color:#fff}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes pulse{0%{r:16;opacity:.9}100%{r:30;opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-140}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes blink{50%{opacity:.35}}
+@keyframes flow{from{left:0;opacity:0}20%{opacity:1}to{left:100%;opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
